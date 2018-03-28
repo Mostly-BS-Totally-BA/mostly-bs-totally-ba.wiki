@@ -113,5 +113,30 @@ There are numerous interaction scripts in the _Interaction_ folder.
 
 **Secret_Passage_Lvl2.cs** - Allows the player to press the interaction button on a specific book shelf on lvl 2 to open a secret passage that bypass much of the level.
 
-**TextBoxManager.cs** - Handles the text boxes for platino monologues. When player triggers _Platino_Speech.cs_, _EnableText()_ is called in _TextBoxManager_, that forces the player to stop moving until the text box disappers. 
+**TextBoxManager.cs** - Handles the text boxes for platino monologues. When player triggers _Platino_Speech.cs_, _EnableText()_ is called in _TextBoxManager_, that forces the player to stop moving until the text box disappears. 
 
+### **Enemy Scripts**
+These are all the enemy scripts currently available. The Script gives the enemy unique properties and interacts with the game world such as player and world items.
+
+**Emeny_movement.cs**- General Movement for enemies.
+
+**takeDamage(int amount)**-Function changes the health of the enemy by the amount sent in.
+ death()-Called when you want to destroy the game object.
+
+**OnCollisionEnter2D(Collision2D coll)**- when entering a collision with another game object, the unity engine will send over the collider of the object you hit. Using this line of code if(coll.gameObject.tag == "Player") we are checking to see if we hit the player. We can write functions that handles what to do when we first hit a game object.
+ 
+**OnCollisionStay2D(Collision2D coll)**- Similar to OnCollisionEnter2D this function deals with what to do when we are continuously touching the game object.
+
+**OnCollisionExit2D(Collision2D coll)**- handle what to do as soon as we stop touching the game object send in.
+
+**MoveEnemy()**-This function moves the enemy towards if he's 2 units away and stops chasing the player if he reaches 4.5 units away.
+
+**onAggro**-This function only turns on the aggro of the enemy.
+ 
+**attack()**-Starts the attack sequence. After 2 secs of changing to a darker shade of red, the enemy sends damage to the player. At 3 secs changes back to default color.
+
+**colorChange()**-changes to color to a shade of red
+
+**colorChange()**- changes color back to original 
+
+**LVL1Boss.cs** The script is the similar to "Emeny_movement.cs". what was changed was the instead of moving towards the player, the boss will charge up his attack and dash at the player's last recorded location. After he's done dashing there's a cooldown of 4 secs before he can dash again. 
