@@ -145,4 +145,40 @@ These are all the enemy scripts currently available. The Script gives the enemy 
 
 **colorChange()**- changes color back to original 
 
-**LVL1Boss.cs** The script is the similar to "Emeny_movement.cs". what was changed was the instead of moving towards the player, the boss will charge up his attack and dash at the player's last recorded location. After he's done dashing there's a cooldown of 4 secs before he can dash again. 
+**LVL1Boss.cs** The script is the similar to "Emeny_movement.cs". what was changed was the instead of moving towards the player, the boss will charge up his attack and dash at the player's last recorded location. After he's done dashing there's a cooldown of 4 secs before he can dash again.
+
+### **Player Scripts**:
+
+These scripts are the basis for controlling the character, moving him around the map and attacking. There are 3 major scripts at the moment used for this. The first one is located in the "Scripts" folder and is named CameraMovement.cs the other 2 are located in the "Player Scripts" sub folder and are named Player_Movement.cs and PlayerAttack.cs
+
+**CameraMovement.cs** - This script is responsible for following the character around it is being moved around the map. This script updates the position of the camera every frame based on where the player has moved by updating the vector coordinates. This all takes place within the LateUpdate() method.
+
+**Player_Movement.cs** - This script is the heart of player movement and handling.
+
+  * **Start()** we are instantiating all the initials values for the start of the game such as locating the player object, the players sword object, and setting the default health value.
+
+  * **Update()** is checking to see whether or not the player is still alive and can continue moving around. 
+
+  * **addKill()** adds 1 to the KillCount every time the player kills an enemy. 
+
+  * **checkKills()** checks if KillCount%5 == 0, if it is this means that the player has killed 5 more enemies and can gain 1 health point. It then increments player health and updates the UI health image.
+
+  * **takeDamage(int amount)** - This method is used when the player takes damage from an enemy and decreases the player health by the amount received. If the health is less than or equal to 0 (zero) then death() is called and game over screen is shown, otherwise it decreased health and updates the UI health bar.
+
+  * **death()** - This method destroys the game object and brings up the game over UI screen.
+
+  * **SetColliderForSprite(int spriteNum)** - This method simply sets the colliders of the player sprite to true or false.
+
+  * **MovePlayer()** - This is where the bulk of player movement logic happens. If the player can not move then we escape out of this method. Otherwise we are obtaining the horizontal and vertical directions of the player and if the player is not attacking we update their direction based on their corresponding horizontal / vertical directions. Lastly we are checking to see if the player is attacking or not. When the "counter variable is not greater than 0 (zero) then the player is not attacking and we set the sword collider to false as well as the isAttacking variable.
+
+  * **OnCollisionStay2D(Collision2D coll)**- Similar to OnCollisionEnter2D this function deals with what to do when we are continuously touching the game object.
+
+  * **OnCollisionExit2D(Collision2D coll)**- handle what to do as soon as we stop touching the game object send in.
+
+**PlayerAttack.cs** - This script handles collision on the sword game object that is a child of the player game object.
+
+  * **OnTriggerEnter2D(Collider2D _enemy)** - When a collision is detected with the sword we check to see if it has the tag "Enemy" and if it does then we send the amount of damage for the enemy to take.
+
+
+
+
