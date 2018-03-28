@@ -12,6 +12,12 @@ Once you have the repository set for use in Unity, you can find all scripts with
 
 Within the _Assets_ folder there are several sub-folders that the scripts are in. All scripts in this project are written in C#.
 
+Also contained in the _Assets_ folder is the _Prefabs_ folder where all game objects are preserved and used repeatedly as needed.
+
+**Please take caution when reviewing any existing scripts, prefabs, and other files**
+
+
+
 ## **Game Manager / UI**
 
 ### **Game Manager / UI Scripts**
