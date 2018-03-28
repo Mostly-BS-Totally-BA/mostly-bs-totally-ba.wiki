@@ -12,6 +12,67 @@ Once you have the repository set for use in Unity, you can find all scripts with
 
 Within the _Assets_ folder there are several sub-folders that the scripts are in. All scripts in this project are written in C#.
 
+## **Game Manager / UI**
+
+### **Game Manager / UI Scripts**
+
+All scripts that manage the game operation, including the transitioning from different states, along with keeping score, lives, the HUD, and the menus are house in the _Game folder.
+
+**GameManager** - Purpose of this is to act as a central hub and maintain the states the game is in at all time. This hub connects attacks and kills to the HUD elements, while also connecting to the main and pause menus. The maintaining of the game state is needed to keep certain actions from occur during unintended parts of the running game. The GameManager is called from the loading of the MainMenu, and is maintained as a Singletone rather than a MonoBehavior. This is to keep a single instance of the code running at all times which is then called rather than using GameObject.Find.
+
+Referencing GameManager requires the following two lines:
+private static GameManager _gm = null; //Goes at top of class
+_gm = GameManager.Instance; //Keep in local function that calls the GameManager
+
+Functions:
+public void SetGameState(GameState gameState) - used to update current game state
+public void StartNewGame() - sets default values for a new game and calls StartLevel()
+public void StartLevel() - sets game state to Game, loads scene in Level value, and refreshes HUD if needed
+public void SetLevel(int level) - change value of Level that is called in StartLevel()
+public void NextLevelTransition() - changes game state to LevelTransition and calls UI to bring up transition dialog
+public void ScoreDecrease(int score) - decrements Score value and refreshes HUD
+public void ScoreIncrease(int score) - increments Score value and refreshes HUD
+public void LivesDecrease(int lives) - decrements LivesCount value and triggers PlayerDead() if new value is below 0
+public void LivesIncrease(int lives) - increments LivesCount value up to current _livesMax value
+public void EscPressed() - handles escape key being keyed for different game states
+public void PlayerDead() - checks if game state is PlayerDead and freezes game for 2 seconds before changing state to GameOver state
+public void GameOver() - checks if game state is GameOver and brings up GameOver dialog if so
+
+**UIManager.cs** - Primarily used to update HUD. Also needed for some options in the pause and main menus.
+Functions:
+public void UpdateLives() - refreshes lives sprites in HUD to match LivesCount value
+public void UpdateScore() - refreshes score text in HUD to match Score value
+public void ShowEscMenu() - brings up escape menu
+public void HideEscMenu() - hides escape menu
+public void SetLevelTransition(bool show) - shows/hide level transition dialog
+public void StartLevel() - linked to transition dialog button to start next level
+public void GameOver() - linked to quit game button
+public void ExitGame() - handles changing to MainMenu state and bring up MainMenu
+private void activateEscMenu(string menu) - used to hide children of escape menu
+
+**MainMenu.cs** - Sets game in a MainMenu state. Handles controls for main menu, including quitting and starting a new game.
+
+**PauseMenu.cs** - Used for buttons that return back to current game and to quit current game.
+
+**LoadScene.cs** - Refreshes HUD on level load.
+
+**Singleton.cs** - Purpose is to make it possible to create singletons instead of monobehavior.
+
+
+### **Game Manager / UI Prefabs**
+
+All prefabs used for the pause menu, trasition dialog, and the HUD are kept in the Canvas folder within the Prefabs folder. A prefab for the main menu does not exist currently.
+
+**HUD** - Currently just has the objects for the score and the lives sprites. Five versions of a heart sprite are used for the lives.
+
+**NewLevel** - This is the tranisiton dialog for going between level 1 and 2. Just contains a large text to add to the game story and a button to move to the next level.
+
+**PauseMenu** - All objects used for the pause menu are contained in here. The default is the main menu, with options to the sub menus. Sub menus include options, instructions, credits, quit confirm, and the dialog that gets displayed when the game is over.
+
+
+
+## **Interaction**
+
 ### **Interaction Scripts**
 
 All scripts that deal with how the player interacts with game objects (excluding enemy sprites) are in the _Interaction_ sub-folder. Within this folder there is another folder named _LVL2_ that contains Scripts that are specific to the games second level. Each unique object interaction requires its own script.
