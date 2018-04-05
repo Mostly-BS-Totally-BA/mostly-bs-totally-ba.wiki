@@ -60,11 +60,11 @@ After the following test procedure the game should have no enemy on the screen. 
 
 # **Opening Door**
         
-## Use case
+## Use Case
 "As a player of the game I will start a new game by pressing ‘New Game’ located at the top of the main menu screen. A dialog appears and I click “Begin Game’ located underneath the dialog. After I enter the game I will walk up to a door until I am in the proximity of the door by using the WASD keys to move the character. Once I am in the proximity of the door I will look at the upper left corner of the screen and see that it says ‘press ‘e’ to open’. When I press ‘e’ on the door the room becomes visible and I can move through the door now."
 
 
 # **Quitting Game**
         
-## Use case
+## Use Case
 "As a player of the game I will start a new game by pressing ‘New Game’ located at the top of the main menu screen. A dialog appears and I click ‘Begin Game’ located underneath the dialog. After I enter the game I will press the ESC key to open up the pause menu in the game. It will appear in the middle of the screen. I will locate the ‘Quit’ option at the bottom of the menu and then click on it. I will be asked ‘Do you really want to quit’ and I will choose yes. I will quit the game and be returned to the main menu. If I wish to completely close the game, I will click on ‘Quit’ located at the bottom of the main menu and the game will be closed."
