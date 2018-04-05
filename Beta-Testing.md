@@ -17,7 +17,7 @@ The target is to test if the options to save and load a game function properly t
    9. Continue moving until a bouncing rat is visible
    10. Move towards the rat until it begins attacking the player, though be prepared to begin attacking soon
    11. Allow the rat to attack the player to bring down two or three levels of the first heart
-   12. Attack the rat with the sword until it disappears
+   12. Attack the rat with the sword until it disappears, by pressing the space bar
    13. Confirm the increase of the score from 0 to 10 from killing the rat
    14. Now that multiple changes have been made to the game, including the score change, health change, and killing of an enemy, begin the save process by bring up the Pause Menu by pressing the ESC key once
    15. Confirm the Pause Menu is visible, noting the similarity of the Main Menu, though two main differences being the options “Resume Game” and “Save Game”
@@ -31,7 +31,7 @@ The target is to test if the options to save and load a game function properly t
    23. Confirm the Main Menu has disappeared and the player has been brought back to the starting location just below the point where the vertical and horizontal paths cross
    24. Use the movement controls to walk the player to the right as performed earlier in order to bring back into view the bouncing rat that had previously been killed
 ### Expected Outcome:
-After following the testing procedure, the current score shown at the top of the screen should match that of the score just prior to saving the game in these steps. Additionally, the current health displayed in the hearts should also be the same as seen before saving the game. It can be confirmed that the game has been loaded fresh since the player position has been set back to the starting location as well as the reappearance of the rat that was killed.
+After following the testing procedure, the current score shown at the top of the screen should match that of the score just prior to saving the game in these steps. Additionally, the current health displayed in the hearts should also be the same as seen before saving the game. It can be confirmed that the game has been loaded fresh since the player position has been set back to the starting location as well as the reappearance of the rat that was killed since save game resets the levels while maintaining health and score values.
         
 
 
@@ -47,7 +47,7 @@ After following the testing procedure, the current score shown at the top of the
 
 ## Testing Procedures
 ### Target:
-The target is to test if the player can fight and kill and enemy unit.Using spacebar to attack.
+The target is to test if the player can fight and kill and enemy unit. Using spacebar to attack.
 ### Testing Procedure:
 1. At the main menu of the game select “new game” by pressing left mouse button over the highlighted “new game” button.
 2. This will bring you to the first level of the game. Using WASD on the keyboard (W to move up, A to move left, S to move 
@@ -57,7 +57,7 @@ The target is to test if the player can fight and kill and enemy unit.Using spac
 5. After two hits on the rat, the rat should be killed.
 
 ### Expected Outcome:
-After the following test procedure the game should have no enemy on the screen. To verify there's a score count at the top of the screen should change from 0 to 10. Your health on the Top right shouldn’t not deplete.
+After the following test procedure the game will have no enemy on the screen. To verify there's a score count at the top of the screen will change from 0 to 10. Your health will be depleted depending on whether the enemy hit managed to hit the player or not.
 
 
 # **Opening Door**
