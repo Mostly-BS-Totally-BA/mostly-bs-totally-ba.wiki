@@ -39,7 +39,7 @@
 
 
 
-**# Killing an Enemy**
+# **Killing an Enemy**
 
 
 ## Use Case
