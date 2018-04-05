@@ -4,7 +4,7 @@
 
 ## Testing Procedures
 * Target:
-* The target is to test if the options to save and load a game function properly to both save and load a game in progress.
+** The target is to test if the options to save and load a game function properly to both save and load a game in progress.
 * Testing Procedure:
    1. Begin by following the procedures to run the executable of the game.
    2. Wait until the Main Menu appears on the screen, indicated by the title “Images of Morphia” at the top and the option “New Game” which begins a new game
@@ -31,7 +31,7 @@
    23. Confirm the Main Menu has disappeared and the player has been brought back to the starting location just below the point where the vertical and horizontal paths cross
    24. Use the movement controls to walk the player to the right as performed earlier in order to bring the bouncing rat that had previously been killed back into view
 * Expected Outcome:
-* After following the testing procedure, the current score shown at the top of the screen should match that of the score just prior to saving the game in these steps. Additionally, the current health displayed in the hearts should also be the same as seen before saving the game. It can be confirmed that the game has been loaded fresh since the player position has been set back to the starting location as well as the reappearance of the rat that was killed.
+** After following the testing procedure, the current score shown at the top of the screen should match that of the score just prior to saving the game in these steps. Additionally, the current health displayed in the hearts should also be the same as seen before saving the game. It can be confirmed that the game has been loaded fresh since the player position has been set back to the starting location as well as the reappearance of the rat that was killed.
         
 
 
