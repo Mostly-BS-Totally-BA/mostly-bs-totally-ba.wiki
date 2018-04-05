@@ -4,7 +4,7 @@
 
 ## Testing Procedures
 ### Target:
-* The target is to test if the options to save and load a game function properly to both save and load a game in progress.
+The target is to test if the options to save and load a game function properly to both save and load a game in progress.
 ### Testing Procedure:
    1. Begin by following the procedures to run the executable of the game.
    2. Wait until the Main Menu appears on the screen, indicated by the title “Images of Morphia” at the top and the option “New Game” which begins a new game
@@ -31,7 +31,7 @@
    23. Confirm the Main Menu has disappeared and the player has been brought back to the starting location just below the point where the vertical and horizontal paths cross
    24. Use the movement controls to walk the player to the right as performed earlier in order to bring the bouncing rat that had previously been killed back into view
 ### Expected Outcome:
-* After following the testing procedure, the current score shown at the top of the screen should match that of the score just prior to saving the game in these steps. Additionally, the current health displayed in the hearts should also be the same as seen before saving the game. It can be confirmed that the game has been loaded fresh since the player position has been set back to the starting location as well as the reappearance of the rat that was killed.
+After following the testing procedure, the current score shown at the top of the screen should match that of the score just prior to saving the game in these steps. Additionally, the current health displayed in the hearts should also be the same as seen before saving the game. It can be confirmed that the game has been loaded fresh since the player position has been set back to the starting location as well as the reappearance of the rat that was killed.
         
 
 
@@ -46,16 +46,16 @@
 “As a player of the game I will start a new game by pressing ‘New Game’ on the main menu screen. The player in the game needs to able to interact with game objects. They’re many objects in the game, the one I am focusing on is the enemy object that will attack and hurt the player. The Player should be able to defend himself by also attacking and destroying the enemy. At the start of the new game there is one enemy rat on the right side of the screen. I should move towards an enemy rat by using WASD and spacebar to attack. In order to land an attack I must be close enough to the enemy that my sword is able to touch him while attacking. After attacking and landing the two hits the enemy rat should die. 
 
 ## Testing Procedures
-* Target:
-   * The target is to test if the player can fight and kill and enemy unit.Using spacebar to attack.
-* Testing Procedure:
+###Target:
+The target is to test if the player can fight and kill and enemy unit.Using spacebar to attack.
+###Testing Procedure:
    * At the main menu of the game select “new game” by pressing left mouse button over the highlighted “new game” button.
    * This will bring you to the first level of the game. Using WASD on the keyboard (W to move up, A to move left, S to move down, D to move right) move right by holding down the “d” key. 
    * There should be one enemy rat on the screen. Move towards the rat until you are touching the rat.
    * Press space bar on the keyboard to perform an attack. Make sure that the sword is hitting the rat to damage it.
    * After two hits on the rat, the rat should be killed.
-* Expected Outcome:
-   * After the following test procedure the game should have no enemy on the screen. To verify there's a score count at the top of the screen should change from 0 to 10. Your health on the Top right shouldn’t not deplete.
+###Expected Outcome:
+After the following test procedure the game should have no enemy on the screen. To verify there's a score count at the top of the screen should change from 0 to 10. Your health on the Top right shouldn’t not deplete.
 
 
 # **Opening Door**
