@@ -3,7 +3,7 @@
 Use Case
 “As a player of this game wanting to save my current progress, I will begin by checking the instruction for how to move the player and perform an attack. Once I have this understood, I will begin a new game using the “New Game” option on the Main Menu, then selecting “Begin Game”. In order to be sure the game saves and loads correctly, I will want to make several changes to the game, including incrementing the score, decrementing the health, and killing an enemy. I will do this by noting the current values for the score and health, then using the ASWD keys, move down the horizontal path to the right until a bouncing rat appears. I will approach the rat until it begins to attack me and allow two or three points of damage come off my hearts. Then I will attack the rat until it disappears, then see the increase of my score from 0 to 10. At this point I will follow the process of saving the game by pressing the ESC key once, then selecting “Save Game” from the Pause Menu that appears. By selecting this option I will notice the Pause Menu disappearing, bring me back to the game in progress. Now to confirm the save has been applied correctly while also testing the load feature, I will quit this game by pressing the ESC key once to bring the Pause Menu back up. Then, I will select “Quit” and then “Yes” to bring me back to the Main Menu. While at the Main Menu, I will choose “Load Game” which will cause the Main Menu to disappear and the player to come back at the starting position. To be sure the save and load worked, I will see the score and hearts are as they were when I saved the game just a few steps earlier. I can also see that I’ve been placed back at the beginning position of the game and if I move back over down the right of the horizontal path, I will see the bouncing rat back again, all of which confirm the save and load as being successful.”
 
-Target:
+**Target**:
 The target is to test if the options to save and load a game function properly to both save and load a game in progress.
 Testing Procedure:
 Begin by following the procedures to run the executable of the game.
@@ -40,9 +40,9 @@ After following the testing procedure, the current score shown at the top of the
 
 Use Case: “As a player of the game I will start a new game by pressing ‘New Game’ on the main menu screen. The player in the game needs to able to interact with game objects. They’re many objects in the game, the one I am focusing on is the enemy object that will attack and hurt the player. The Player should be able to defend himself by also attacking and destroying the enemy. At the start of the new game there is one enemy rat on the right side of the screen. I should move towards an enemy rat by using WASD and spacebar to attack. In order to land an attack I must be close enough to the enemy that my sword is able to touch him while attacking. After attacking and landing the two hits the enemy rat should die. 
 
-* Target:
-** The target is to test if the player can fight and kill and enemy unit.Using spacebar to attack.
-* Testing Procedure:
+ Target:
+* The target is to test if the player can fight and kill and enemy unit.Using spacebar to attack.
+ Testing Procedure:
 * At the main menu of the game select “new game” by pressing left mouse button over the highlighted “new game” button.
 * This will bring you to the first level of the game. Using WASD on the keyboard (W to move up, A to move left, S to move down, D to move right) move right by holding down the “d” key. 
 * There should be one enemy rat on the screen. Move towards the rat until you are touching the rat.
