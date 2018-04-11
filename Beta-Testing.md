@@ -6,25 +6,26 @@
 ### Target:
 The target is to test if the options to save and load a game function properly to both save and load a game in progress. The minimal indications required for the test to be considered a success involves the presence or absence of the game’s first level story, in addition to the location in which the player is positioned when the game begins.
 ### Testing Procedure:
-* Begin by following the procedures to run the executable of the game.
-* Wait until the Main Menu appears on the screen, indicated by the title “Images of Morphia” at the top and the option “New Game” which begins a new game
-* Select the option “New Game” to start playing a new game
-* Take a moment to confirm the story has displayed with the option at the bottom “Begin Game” 
-* When finished reading the story, choose “Begin Game”
-* With the player now in view, first consider the starting location of the player.
-* Be sure to note this starting position as being within a forest, specifically just about at the point where the vertical path connects to the horizontal path. 
-* Use the movement controls to move the player away from this starting position. The exact ending place is at the tester’s discretion, so long that it is within the first level and not at the starting position.
-* When ready to begin the save process, make a note of your player’s position, then bring up the Pause Menu by pressing the ESC key once
-* Confirm the Pause Menu is visible, noting the similarity of the Main Menu, though two main differences being the options “Resume Game” and “Save Game”
-* Select the option “Save Game”
-* Confirm the Pause Menu has disappeared after selecting the option. If the menu is still visible, you may not have clicked the option correctly so should try it again until it disappears.
-* Once the Pause Menu has disappeared, bring the Pause Menu back up by pressing the ESC key once
-* With the Pause Menu visible, select the option “Quit” at the bottom”
-* Confirm the options “Yes” and “No” are available. If so, select “Yes”.
-* Confirm the Main Menu has returned with the options for “New Game” and “Load Game”.
-* Select the option “Load Game”
-* After selecting this options, first consider that despite the game having started up, the story displayed earlier was not seen this time
-* Now consider that the player position is back at the starting location in the forest, where the horizontal and vertical paths meet.
+1. Begin by following the procedures to run the executable of the game.
+1. Wait until the Main Menu appears on the screen, indicated by the title “Images of Morphia” at the top and the option “New Game” which begins a new game
+1. Select the option “New Game” to start playing a new game
+1. Take a moment to confirm the story has displayed with the option at the bottom “Begin Game” 
+1. When finished reading the story, choose “Begin Game”
+1. With the player now in view, first consider the starting location of the player.
+1. Be sure to note this starting position as being within a forest, specifically just about at the point where the vertical path connects to the horizontal path. 
+1. Use the movement controls to move the player away from this starting position. The exact ending place is at the tester’s discretion, so long that it is within the first level and not at the starting position.
+1. When ready to begin the save process, make a note of your player’s position, then bring up the Pause Menu by pressing the ESC key once
+1. Confirm the Pause Menu is visible, noting the similarity of the Main Menu, though two main differences being the options “Resume Game” and “Save Game”
+1. Select the option “Save Game”
+1. Confirm the Pause Menu has disappeared after selecting the option. If the menu is still visible, you may not have clicked the option correctly so should try it again until it disappears.
+1. Once the Pause Menu has disappeared, bring the Pause Menu back up by pressing the ESC key once
+1. With the Pause Menu visible, select the option “Quit” at the bottom”
+1. Confirm the options “Yes” and “No” are available. If so, select “Yes”.
+1. Confirm the Main Menu has returned with the options for “New Game” and “Load Game”.
+1. Select the option “Load Game”
+1. After selecting this options, first consider that despite the game having started up, the story displayed earlier was not seen this time
+1. Now consider that the player position is back at the starting location in the forest, where the horizontal and vertical paths meet.
+
 
 
 ### Expected Outcome:
