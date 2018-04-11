@@ -1,38 +1,33 @@
 # **Save and Load**
 ## Use Case
-“As a player of this game wanting to save my current progress, I will begin by checking the instruction for how to move the player and perform an attack. Once I have this understood, I will begin a new game using the “New Game” option on the Main Menu, then select “Begin Game”. In order to be sure the game saves and loads correctly, I will want to make several changes to the game, including incrementing the score, decrementing the health, and killing an enemy. I will do this by noting the current values for the score and health, then using the ASWD keys, move across the horizontal path to the right until a bouncing rat appears. I will approach the rat until it begins to attack me and allow two or three points of damage come off from my hearts. Then I will attack the rat until it disappears and see the increase of my score from 0 to 10. At this point I will follow the process of saving the game by pressing the ESC key once, then selecting “Save Game” from the Pause Menu that appears. By selecting this option I will notice the Pause Menu has disappeared, bringing me back to the game in progress. Now to confirm the save has been applied correctly while also testing the load feature, I will quit this game by pressing the ESC key once to bring the Pause Menu back up. Then, I will select “Quit” and then “Yes” to bring me back to the Main Menu. While at the Main Menu, I will choose “Load Game” which will cause the Main Menu to disappear and the player to come back at the starting position. To be sure the save and load worked, I will see the score and hearts are as they were when I saved the game just a few steps earlier. I can also see that I’ve been placed back at the beginning position of the game and if I move back over across to the right of the horizontal path, I will see the bouncing rat back again, all of which confirm the save and load as being successful.”
+“As a player of this game wanting to save my current progress, I will begin by considering what will be the minimal indication for a game to have successfully been saved and loaded. This minimum indication involves the short story that is displayed after selecting “New Game” from the main menu. The indication will also be determined by the player’s starting position when the game begins. By selecting the option “New Game” from the main menu, I see a short story is displayed concerning the player’s origin and purpose. By selecting “Begin Game” I am now able to start the game and begin playing as normal. Before I do so, I will take notice of the starting position of my player. Now, I will take a minimal action to move the player from this starting position using the ASWD keys. How far I want to move the player is up to me, so long as I know for sure it is not the initial starting point. Once I am satisfied with my new position, I will follow the process of saving the game by pressing the ESC key once, then selecting “Save Game” from the Pause Menu that appears. By selecting this option I will notice the Pause Menu has disappeared, bringing me back to the game in progress. Now to confirm the save has been applied correctly while also testing the load feature, I will quit this game by pressing the ESC key once to bring the Pause Menu back up. Then, I will select “Quit” and then “Yes” to bring me back to the Main Menu. While at the Main Menu, I will choose “Load Game”. At this point, I will notice that the story that was displayed to be earlier is not displayed to me now. Additionally I will see that my player’s position is back at the starting point. Because of this, I will know the minimal indications have been met and that the save and load functions to work as intended.”
 
 ## Testing Procedures
 ### Target:
-The target is to test if the options to save and load a game function properly to both save and load a game in progress.
+The target is to test if the options to save and load a game function properly to both save and load a game in progress. The minimal indications required for the test to be considered a success involves the presence or absence of the game’s first level story, in addition to the location in which the player is positioned when the game begins.
 ### Testing Procedure:
-   1. Begin by following the procedures to run the executable of the game.
-   2. Wait until the Main Menu appears on the screen, indicated by the title “Images of Morphia” at the top and the option “New Game” which begins a new game
-   3. Select the option “How to Play” to understand how to use the controls for movement and attack
-   4. Once the controls are understood, press the ESC key to return to the main menu
-   5. Select the option “New Game” to start playing a new game, then choose “Begin Game”
-   6. Take note of and confirm the starting score as 0 and the hearts that are completely filled at the top of the screen
-   7. Consider the vertical path in which the player begins the game and also the horizontal path that extends only to the right of the screen
-   8. Use the movement controls to move the player across along this horizontal path to the right of the screen
-   9. Continue moving until a bouncing rat is visible
-   10. Move towards the rat until it begins attacking the player, though be prepared to begin attacking soon
-   11. Allow the rat to attack the player to bring down two or three levels of the first heart
-   12. Attack the rat with the sword until it disappears, by pressing the space bar
-   13. Confirm the increase of the score from 0 to 10 from killing the rat
-   14. Now that multiple changes have been made to the game, including the score change, health change, and killing of an enemy, begin the save process by bring up the Pause Menu by pressing the ESC key once
-   15. Confirm the Pause Menu is visible, noting the similarity of the Main Menu, though two main differences being the options “Resume Game” and “Save Game”
-   16. Select the option “Save Game”
-   17. Confirm the Pause Menu has disappeared after selecting the option. If the menu is still visible, try repositioning where the “Save Game” option is being selected then click it again
-   18. Once the Pause Menu has disappeared, bring the Pause Menu back up by pressing the ESC key once
-   19. With the Pause Menu visible, select the option “Quit” at the bottom”
-   20. Confirm the options “Yes” and “No” are available. If so, select “Yes”.
-   21. Confirm has brought back the Main Menu, with the options for “New Game” and “Load Game”.
-   22. Select the option “Load Game”
-   23. Confirm the Main Menu has disappeared and the player has been brought back to the starting location just below the point where the vertical and horizontal paths cross
-   24. Use the movement controls to walk the player to the right as performed earlier in order to bring back into view the bouncing rat that had previously been killed
+Begin by following the procedures to run the executable of the game.
+Wait until the Main Menu appears on the screen, indicated by the title “Images of Morphia” at the top and the option “New Game” which begins a new game
+Select the option “New Game” to start playing a new game
+Take a moment to confirm the story has displayed with the option at the bottom “Begin Game” 
+When finished reading the story, choose “Begin Game”
+With the player now in view, first consider the starting location of the player.
+Be sure to note this starting position as being within a forest, specifically just about at the point where the vertical path connects to the horizontal path. 
+Use the movement controls to move the player away from this starting position. The exact ending place is at the tester’s discretion, so long that it is within the first level and not at the starting position.
+When ready to begin the save process, make a note of your player’s position, then bring up the Pause Menu by pressing the ESC key once
+Confirm the Pause Menu is visible, noting the similarity of the Main Menu, though two main differences being the options “Resume Game” and “Save Game”
+Select the option “Save Game”
+Confirm the Pause Menu has disappeared after selecting the option. If the menu is still visible, you may not have clicked the option correctly so should try it again until it disappears.
+Once the Pause Menu has disappeared, bring the Pause Menu back up by pressing the ESC key once
+With the Pause Menu visible, select the option “Quit” at the bottom”
+Confirm the options “Yes” and “No” are available. If so, select “Yes”.
+Confirm the Main Menu has returned with the options for “New Game” and “Load Game”.
+Select the option “Load Game”
+After selecting this options, first consider that despite the game having started up, the story displayed earlier was not seen this time
+Now consider that the player position is back at the starting location in the forest, where the horizontal and vertical paths meet.
 ### Expected Outcome:
-After following the testing procedure, the current score shown at the top of the screen should match that of the score just prior to saving the game in these steps. Additionally, the current health displayed in the hearts should also be the same as seen before saving the game. It can be confirmed that the game has been loaded fresh since the player position has been set back to the starting location as well as the reappearance of the rat that was killed since save game resets the levels while maintaining health and score values.
-        
+After following the testing procedure the test should have noticed the player position resting back to the starting point and lack of a visible story. If so, the minimal indications have been met and it is confirmed that the save and load functions have operated as intended.
+
 
 
 
