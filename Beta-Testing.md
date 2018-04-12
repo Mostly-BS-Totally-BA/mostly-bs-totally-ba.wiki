@@ -41,21 +41,21 @@ After following the testing procedure the test should have noticed the player po
 
 
 ## Use Case
-“As a player of the game I will start a new game by pressing ‘New Game’ on the main menu screen. The player in the game needs to able to interact with game objects. They’re many objects in the game, the one I am focusing on is the enemy object that will attack and hurt the player. The Player should be able to defend himself by also attacking and destroying the enemy. At the start of the new game there is one enemy rat on the right side of the screen. I should move towards an enemy rat by using WASD and spacebar to attack. In order to land an attack I must be close enough to the enemy that my sword is able to touch him while attacking. After attacking and landing the two hits the enemy rat should die."
+“As a player of the game I will start a new game by pressing ‘New Game’ on the main menu screen. The player in the game needs to able to interact with game objects. They’re many objects in the game, the one I am focusing on is the enemy object that will attack and hurt the player. The Player should be able to defend themselves by also attacking and destroying the enemy. At the start of the new game there is one enemy rat on the right side of the screen. I should move towards an enemy rat by using the WASD keys and spacebar to attack. In order to land an attack I must be close enough to the enemy that my sword is able to touch him while attacking. After attacking and landing the two hits the enemy rat should die (disappearing from the screen) and the player's score, which can be found in white character at the top middle of the screen, will increment by 10."
 
 ## Testing Procedures
 ### Target:
-The target is to test if the player can fight and kill and enemy unit. Using spacebar to attack.
+The target is to test if the player can fight and kill and enemy unit, using the spacebar to attack.
 ### Testing Procedure:
 1. At the main menu of the game select “new game” by pressing left mouse button over the highlighted “new game” button.
 2. This will bring you to the first level of the game. Using WASD on the keyboard (W to move up, A to move left, S to move 
    down, D to move right) move right by holding down the “d” key. 
 3. There should be one enemy rat on the screen. Move towards the rat until you are touching the rat.
 4. Press space bar on the keyboard to perform an attack. Make sure that the sword is hitting the rat to damage it.
-5. After two hits on the rat, the rat should be killed.
+5. After two hits on the rat, the rat should be killed and removed (disappear) from the screen.
 
 ### Expected Outcome:
-After the following test procedure the game will have no enemy on the screen. To verify there's a score count at the top of the screen will change from 0 to 10. Your health will be depleted depending on whether the enemy hit managed to hit the player or not.
+After the following test procedure the rat killed will have disappeared from the screen, and the score count at the top middle of the screen will change from 0 to 10.
 
 
 # **Opening Door**
